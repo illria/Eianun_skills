@@ -1,0 +1,58 @@
+# 从 CeQRz8RQkl0 真实音频提炼的“能力递进型教程”配方。
+# 只学习结构和剪辑规则，不复制原视频文案、画面或声音。
+
+id: reference_capability_ladder
+name: 能力递进型教程
+source: "CeQRz8RQkl0 · 真实音频 SenseVoice 分析"
+notes: "结果承诺后，用一次成功配置建立信任，再逐步升级到复杂案例和真实调用。"
+
+hook:
+  type: result_problem_solution
+  first_3s_must_include: ["结果", "对象", "长期/免费/省钱之一"]
+  first_success_deadline_sec: 30
+
+structure:
+  - result_promise
+  - tool_context
+  - first_success
+  - capability_gap
+  - skill_or_workflow_demo
+  - complex_case
+  - agent_integration
+  - real_world_proof
+  - cta
+
+pacing:
+  target_duration_sec: [90, 420]
+  avg_shot_sec: 2.4
+  min_visual_change_sec: 0.8
+  max_visual_change_sec: 4.0
+  dead_air_max_sec: 0.25
+  action_feedback_max_sec: 2.0
+  result_recap_interval_sec: 25
+  cut_on_action_or_result: true
+
+script:
+  sentence_max_chars: 30
+  connectors: ["首先", "然后", "接下来", "这里", "好", "正好", "最后"]
+  required_action_verbs: ["打开", "进入", "点击", "输入", "选择", "填写", "复制", "保存", "重启", "生成", "测试", "授权"]
+  bridge_form: "限制/需求 -> 动作 -> 成功反馈 -> 下一能力"
+  keep_one_claim_per_sentence: true
+
+visual:
+  primary: screen_action_and_result
+  show_ui_action: true
+  show_success_feedback: true
+  preserve_source_pixels: true
+  prefer_result_cut_over_random_zoom: true
+  chapter_card_on_capability_change: true
+
+subtitle:
+  position: bottom_safe
+  max_lines: 2
+  cut_on_sentence_end: true
+  highlight_tokens: ["免费", "稳定", "配置", "生成", "成功", "授权", "API", "Skill", "Agent"]
+
+cta:
+  form: "真实结果总结 + 下一步/完整版承接"
+  last_sec: 3

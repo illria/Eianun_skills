@@ -6,7 +6,7 @@
 
 #### 个人 Agent Skills 集合
 
-[![Skills](https://img.shields.io/badge/Skills-4-10B981?style=for-the-badge)](#-skills)
+[![Skills](https://img.shields.io/badge/Skills-5-10B981?style=for-the-badge)](#-skills)
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-Compatible-3B82F6?style=for-the-badge)](https://agentskills.io)
 [![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 这个仓库用于存放可直接安装到 Codex、Claude Code、OpenCode、OpenClaw、Hermes 等 Agent 环境里的 Skills。
 
-当前包含文案生成、YouTube 缩略图、Seedance 分镜提示词、必剪字幕提取等个人常用 Skills。每个 Skill 都是独立目录，可以单独安装，也可以一次性安装全部。
+当前包含文案生成、YouTube 缩略图、Seedance 分镜提示词、必剪字幕提取和自动 ReCut 剪辑中心等个人常用 Skills。每个 Skill 都是独立目录，可以单独安装，也可以一次性安装全部。
 
 ---
 
@@ -36,6 +36,7 @@
 | `youtube-thumbnail-producer-codex-v4` | 中文 YouTube 标题与高点击缩略图生成工作流 | [SKILL.md](./youtube-thumbnail-producer-codex-v4/SKILL.md) · [使用说明](./youtube-thumbnail-producer-codex-v4/USAGE.md) |
 | `seedance-storyboard-prompt` | Seedance 分镜提示词、垫图描述、反馈诊断与修订 | [SKILL.md](./seedance-storyboard-prompt/SKILL.md) · [使用说明](./seedance-storyboard-prompt/USAGE.md) |
 | `bcut-subtitle-extractor` | 提取必剪/Bcut 草稿字幕并导出普通版与增强版 SRT | [SKILL.md](./bcut-subtitle-extractor/SKILL.md) · [命令参考](./bcut-subtitle-extractor/references/api_reference.md) |
+| `eianun-auto-recut` | 将 YouTube 教程长视频重构为可审核的抖音短视频草稿 | [SKILL.md](./eianun-auto-recut/SKILL.md) |
 
 ---
 
@@ -58,7 +59,7 @@ bash setup.sh
 只安装指定 Skill：
 
 ```bash
-bash setup.sh ai-tool-viral-post-writer youtube-thumbnail-producer-codex-v4 bcut-subtitle-extractor
+bash setup.sh ai-tool-viral-post-writer youtube-thumbnail-producer-codex-v4 bcut-subtitle-extractor eianun-auto-recut
 ```
 
 ### 方式 2：手动安装
@@ -70,6 +71,7 @@ cp -R Eianun_skills/ai-tool-viral-post-writer ~/.codex/skills/
 cp -R Eianun_skills/youtube-thumbnail-producer-codex-v4 ~/.codex/skills/
 cp -R Eianun_skills/seedance-storyboard-prompt ~/.codex/skills/
 cp -R Eianun_skills/bcut-subtitle-extractor ~/.codex/skills/
+cp -R Eianun_skills/eianun-auto-recut ~/.codex/skills/
 ```
 
 ### 方式 3：Agent 内安装
@@ -114,6 +116,12 @@ $ai-tool-viral-post-writer 更新素材库：
 
 ```text
 $bcut-subtitle-extractor 提取最新必剪字幕生成 SRT
+```
+
+自动 ReCut 教程短视频：
+
+```text
+$eianun-auto-recut 基于 assets/user_assets/source 的视频和 SRT 生成可审核教程短视频草稿
 ```
 
 ---
@@ -196,6 +204,14 @@ $bcut-subtitle-extractor 提取最新必剪字幕生成 SRT
 - [SKILL.md](./bcut-subtitle-extractor/SKILL.md)
 - [命令参考](./bcut-subtitle-extractor/references/api_reference.md)
 - [草稿结构说明](./bcut-subtitle-extractor/references/bcut-draft-notes.md)
+
+### eianun-auto-recut
+
+> 将横屏 YouTube 教程按参考视频的节奏和结构重构为抖音短视频，并保留 ReCut 审核与个性化操作日志。
+
+入口：
+
+- [SKILL.md](./eianun-auto-recut/SKILL.md)
 
 ## 开发与校验
 

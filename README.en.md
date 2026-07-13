@@ -6,7 +6,7 @@
 
 #### Personal Agent Skills collection
 
-[![Skills](https://img.shields.io/badge/Skills-4-10B981?style=for-the-badge)](#skills)
+[![Skills](https://img.shields.io/badge/Skills-5-10B981?style=for-the-badge)](#skills)
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-Compatible-3B82F6?style=for-the-badge)](https://agentskills.io)
 [![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 This repository contains installable Skills for Codex, Claude Code, OpenCode, OpenClaw, Hermes, and other Agent environments that support the Agent Skills format.
 
-It currently includes personal Skills for Chinese AI-tool copywriting, YouTube thumbnail production, Seedance storyboard prompts, and Bcut subtitle extraction. Each Skill is an independent directory and can be installed separately.
+It currently includes personal Skills for Chinese AI-tool copywriting, YouTube thumbnail production, Seedance storyboard prompts, Bcut subtitle extraction, and automatic ReCut editing. Each Skill is an independent directory and can be installed separately.
 
 ## Skills
 
@@ -24,6 +24,7 @@ It currently includes personal Skills for Chinese AI-tool copywriting, YouTube t
 | `youtube-thumbnail-producer-codex-v4` | Chinese YouTube title and thumbnail production workflow | [SKILL.md](./youtube-thumbnail-producer-codex-v4/SKILL.md) · [Usage](./youtube-thumbnail-producer-codex-v4/USAGE.md) |
 | `seedance-storyboard-prompt` | Seedance storyboard prompts, pad-image prompts, diagnostics, and revisions | [SKILL.md](./seedance-storyboard-prompt/SKILL.md) · [Usage](./seedance-storyboard-prompt/USAGE.md) |
 | `bcut-subtitle-extractor` | Extract Bcut draft captions and export source/enhanced SRT files | [SKILL.md](./bcut-subtitle-extractor/SKILL.md) · [CLI reference](./bcut-subtitle-extractor/references/api_reference.md) |
+| `eianun-auto-recut` | Rebuild long-form YouTube tutorials into reviewable short-video drafts | [SKILL.md](./eianun-auto-recut/SKILL.md) |
 
 ## Install
 
@@ -38,7 +39,7 @@ bash setup.sh
 Install only one skill:
 
 ```bash
-bash setup.sh ai-tool-viral-post-writer youtube-thumbnail-producer-codex-v4 bcut-subtitle-extractor
+bash setup.sh ai-tool-viral-post-writer youtube-thumbnail-producer-codex-v4 bcut-subtitle-extractor eianun-auto-recut
 ```
 
 Manual install:
@@ -50,6 +51,7 @@ cp -R Eianun_skills/ai-tool-viral-post-writer ~/.codex/skills/
 cp -R Eianun_skills/youtube-thumbnail-producer-codex-v4 ~/.codex/skills/
 cp -R Eianun_skills/seedance-storyboard-prompt ~/.codex/skills/
 cp -R Eianun_skills/bcut-subtitle-extractor ~/.codex/skills/
+cp -R Eianun_skills/eianun-auto-recut ~/.codex/skills/
 ```
 
 ## Usage
@@ -98,6 +100,12 @@ Bcut subtitle extraction:
 
 ```text
 $bcut-subtitle-extractor 提取最新必剪字幕生成 SRT
+```
+
+Automatic ReCut tutorial editing:
+
+```text
+$eianun-auto-recut Generate a reviewable tutorial short from the video and SRT in assets/user_assets/source.
 ```
 
 ## Validation

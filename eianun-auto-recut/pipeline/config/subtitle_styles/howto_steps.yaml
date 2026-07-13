@@ -1,0 +1,26 @@
+# 操作步骤型 — 申请/配置/部署
+
+id: howto_steps
+name: 操作闭环
+description: 钩子承诺 → 分步操作 → 结果确认 → CTA，适合申请 API / 面板配置。
+
+structure:
+  - 钩子
+  - 步骤
+  - 结果
+  - CTA
+
+hook_type: 操作闭环
+subtitle_style: douyin_pop
+visual_bias: screen_zoom
+cover_badge: 跟我做
+
+timing:
+  open_hook_max_sec: 3
+  prefer_result_first: false
+
+ass:
+  font_size: 46
+  max_chars: 11
+  margin_v: 220
+  highlight: true

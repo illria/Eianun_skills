@@ -1,0 +1,26 @@
+# 实测证明型 — 压力/延迟/稳定性
+
+id: proof_demo
+name: 场景实测
+description: 场景引入 → 实测过程 → 结果数字 → CTA，适合高强度/延迟/稳定性演示。
+
+structure:
+  - 钩子
+  - 验证
+  - 结果
+  - CTA
+
+hook_type: 场景→结果
+subtitle_style: douyin_pop
+visual_bias: screen_zoom
+cover_badge: 实测
+
+timing:
+  open_hook_max_sec: 3
+  prefer_result_first: false
+
+ass:
+  font_size: 46
+  max_chars: 12
+  margin_v: 180
+  highlight: true

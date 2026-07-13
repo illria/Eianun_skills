@@ -1,0 +1,5 @@
+interface:
+  display_name: "Eianun Auto ReCut"
+  short_description: "Turn long-form tutorial videos into reviewable short-video drafts with learned pacing."
+  icon: "🎬"
+  brand_color: "#14B8A6"

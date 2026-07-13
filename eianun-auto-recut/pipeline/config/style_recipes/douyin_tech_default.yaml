@@ -1,0 +1,38 @@
+# 参考节奏配方示例（结构模仿，不复制内容）
+# 由 style_recipe 模块从参考短视频摘要生成/手写维护
+
+id: douyin_tech_default
+name: 科技教程通用节奏
+source: manual+reference_library
+notes: 仅提取可量化剪辑配方，不复制画面/配音/文案
+
+hook:
+  type: result_or_number_first
+  first_3s_subtitle_chars: 10
+  first_3s_must_include: ["数字", "免费", "结果词"]
+
+pacing:
+  avg_shot_sec: 4.5
+  min_visual_change_sec: 2.0
+  max_visual_change_sec: 5.0
+  zoom_or_cut_per_min: 8
+
+subtitle:
+  position: bottom
+  font_size_rel: 0.036
+  color: "#FFFFFF"
+  outline: 4
+  chars_per_screen: [8, 16]
+  highlight_tokens: ["免费", "额度", "API", "Token", "部署"]
+
+audio:
+  bgm_intensity: low
+  voice_to_bgm_db: 12
+
+cta:
+  form: "完整版/关注+评论引导"
+  last_sec: 5
+
+layout_bias:
+  primary: screen_zoom
+  fallback: blur_pad

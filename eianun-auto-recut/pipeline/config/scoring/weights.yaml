@@ -1,0 +1,49 @@
+version: 2
+updated_from_feedback: true
+dimensions:
+  hook_strength: 1.0
+  standalone: 0.9
+  problem_method_result: 1.1
+  concrete_numbers: 1.0
+  density: 0.8
+  filler_penalty: 1.2
+  visual_variety: 0.6
+hooks:
+  巨额免费额度: 32.2
+  多来源汇总: 18.0
+  零成本利益点: 25.3
+  稳定性结果: 18.4
+  工程能力: 16.0
+  可落地部署: 16.1
+  可复用项目: 13.8
+  实测证明: 12.0
+  降低门槛: 10.0
+  避坑冲突: 10.0
+feedback:
+  alpha: 0.15
+  min_weight: 6
+  max_weight: 40
+last_feedback_adjust:
+  rows: 3
+  applied:
+    巨额免费额度:
+      old: 28.0
+      delta: 4.2
+      new: 32.2
+    零成本利益点:
+      old: 22.0
+      delta: 3.3
+      new: 25.3
+    稳定性结果:
+      old: 16.0
+      delta: 2.4
+      new: 18.4
+    可复用项目:
+      old: 12.0
+      delta: 1.8
+      new: 13.8
+    可落地部署:
+      old: 14.0
+      delta: 2.1
+      new: 16.1
+  ts: "2026-07-11T11:11:01.752970+00:00"

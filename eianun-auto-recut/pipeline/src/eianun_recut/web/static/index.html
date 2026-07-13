@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Eianun ReCut 审核台</title>
+  <link rel="stylesheet" href="/static/app.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">ER</div>
+        <div>
+          <h1>Eianun ReCut</h1>
+          <p class="muted">本地审核 · 不自动发布</p>
+        </div>
+      </div>
+      <label class="field">
+        <span>期次</span>
+        <select id="episodeSelect"></select>
+      </label>
+      <div id="episodeMeta" class="meta"></div>
+      <div class="side-actions">
+        <button id="btnRefresh" class="btn ghost">刷新</button>
+        <button id="btnFinalize" class="btn primary">确认导出 final/</button>
+      </div>
+      <div id="statusBar" class="status">就绪</div>
+    </aside>
+
+    <main class="main">
+      <section class="clips" id="clipList"></section>
+      <section class="detail" id="detail">
+        <div class="empty">选择左侧候选开始审核</div>
+      </section>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

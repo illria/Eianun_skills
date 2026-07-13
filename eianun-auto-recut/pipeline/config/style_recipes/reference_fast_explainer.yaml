@@ -1,0 +1,65 @@
+# 参考视频 FwAQ75QCEoU 的可量化节奏配方。
+# 只模仿结构、信息密度和镜头节拍，不复制原作者的文案、画面或声音。
+
+id: reference_fast_explainer
+name: 快节奏保姆级教程
+source: "FwAQ75QCEoU · 长期免费使用Codex，Hermes等Agent工具，保姆级攻略"
+notes: "结果承诺前置、短句驱动、每一步都有画面反馈；适合把横屏教学素材重写成短视频。"
+
+hook:
+  type: result_problem_solution
+  first_3s_subtitle_chars: 18
+  first_3s_must_include: ["结果", "对象", "长期/免费/省钱之一"]
+  promise_deadline_sec: 8
+
+structure:
+  - result_promise
+  - tool_or_method_list
+  - numbered_steps
+  - proof_demo
+  - selection_advice
+  - cta
+
+pacing:
+  target_duration_sec: [45, 90]
+  avg_shot_sec: 1.8
+  avg_visual_change_sec: 1.8
+  min_visual_change_sec: 0.7
+  max_visual_change_sec: 3.2
+  visual_changes_per_min: [20, 36]
+  dead_air_max_sec: 0.22
+  filler_word_policy: remove_when_not_semantic
+  action_feedback_max_sec: 1.4
+  result_recap_interval_sec: 18
+
+script:
+  sentence_max_chars: 24
+  sentence_target_sec: [1.2, 3.0]
+  connectors: ["先", "然后", "接下来", "这里", "最后"]
+  required_action_verbs: ["打开", "点击", "选择", "填写", "保存", "验证"]
+  keep_one_claim_per_sentence: true
+  rewrite_when_source_gap_sec_gt: 1.0
+
+subtitle:
+  position: bottom_safe
+  chars_per_screen: [6, 14]
+  max_lines: 2
+  highlight_tokens: ["免费", "额度", "API", "Token", "稳定", "成功", "保存", "验证"]
+  cut_on_sentence_end: true
+
+visual:
+  primary: screen_zoom
+  fallback: blur_pad
+  show_ui_action: true
+  insert_step_card_sec: 0.35
+  preserve_source_pixels: true
+
+audio:
+  source_voice: original_or_authorized_clone
+  bgm_intensity: low
+  voice_to_bgm_db: 14
+  duck_bgm_on_action: true
+
+cta:
+  form: "一句总结 + 下一步/完整版承接"
+  last_sec: 3

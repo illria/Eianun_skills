@@ -1,0 +1,27 @@
+# 结果前置（默认）— 科技教程爆款结构
+
+id: result_first
+name: 结果前置
+description: 先甩结果/数字，再补问题与方法，适合额度、成功率、对比类。
+
+structure:
+  - 结果
+  - 验证
+  - 钩子
+  - 方法
+  - CTA
+
+hook_type: 结果前置
+subtitle_style: douyin_pop
+visual_bias: screen_zoom
+cover_badge: 先看结果
+
+timing:
+  open_hook_max_sec: 3
+  prefer_result_first: true
+
+ass:
+  font_size: 48
+  max_chars: 12
+  margin_v: 200
+  highlight: true

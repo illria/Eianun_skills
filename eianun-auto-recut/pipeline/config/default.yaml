@@ -1,0 +1,45 @@
+# Eianun ReCut 默认配置
+
+video:
+  width: 720
+  height: 1280
+  fps: 30
+  crf_a: 23
+  crf_b: 20
+  preset_a: ultrafast
+  preset_b: veryfast
+
+candidate:
+  window_min_sec: 20
+  window_max_sec: 120
+  target_min_sec: 30
+  target_max_sec: 90
+  default_top_k: 6
+  render_top: 3
+
+subtitle:
+  max_chars_per_line: 12
+  font_size: 46
+  margin_v_default: 160
+  margin_v_ui_heavy: 220
+
+cover:
+  width: 720
+  height: 1280
+
+paths:
+  # 相对 pipeline 根目录；用户原始资产统一放在项目根目录的 assets/user_assets/source
+  default_proxy: ../assets/user_assets/source/proxy.mp4
+  default_episode: ../assets/user_assets/source
+  default_output: outputs
+
+styles:
+  default: result_first
+  available:
+    - result_first
+    - howto_steps
+    - proof_demo
+
+scoring:
+  weights_file: config/scoring/weights.yaml
+  feedback_log: config/scoring/publish_feedback.jsonl
